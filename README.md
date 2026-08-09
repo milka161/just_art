@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff8fc7&height=120&section=header&text=My-Art&fontSize=42Color=f8434&animation=fadeIn&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff8fc7&height=120&section=header&text=My-Art&fontSize=42Color=ff4fa3&animation=fadeIn&fontAlignY=55" width="100%" />
 
 ### Heyyyyy 🎨
 
