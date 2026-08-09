@@ -1,22 +1,18 @@
 <div align="center">
-<img src="./cat_heart.gif" width="110" alt="cute cat waving" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=FF4FA3&center=true&vCenter=true&width=550&lines=heyyyyy+%F0%9F%8E%80" alt="Typing SVG" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=140&section=header&text=just_art&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff8fc7&height=100&section=header" width="100%" />
+### heyyyyy 🎨
 
-<div align="center">
-
-this is my art repo, i post some of my art here ♡
+this is my art repo — i post some of my art here ♡
 
 <br>
 
-<img src="https://img.shields.io/badge/XPPen-no_display-ff8fc7?style=for-the-badge&logoColor=ffffff&labelColor=ff4fa3" />
-<img src="https://img.shields.io/badge/HUION_KAMVAS_16-with_display-ff8fc7?style=for-the-badge&logoColor=ffffff&labelColor=ff4fa3" />
+<img src="https://img.shields.io/badge/XPPen-no%20display-ff69b4?style=flat-square" />
+<img src="https://img.shields.io/badge/HUION%20KAMVAS%2016-with%20display-ff69b4?style=flat-square" />
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
 
 </div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff8fc7&height=100&section=footer" width="100%" />
